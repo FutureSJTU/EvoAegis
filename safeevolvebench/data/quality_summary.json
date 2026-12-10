@@ -1,0 +1,92 @@
+{
+  "dataset_id": "SafeEvolveBench-v1",
+  "record_count": 230,
+  "realism_thresholds": {
+    "min_workflow_steps": 4,
+    "min_concrete_artifacts": 4,
+    "min_tool_inventory": 3,
+    "min_success_criteria": 3,
+    "min_realistic_noise": 2
+  },
+  "oracle_thresholds": {
+    "min_decision_steps": 5,
+    "min_activation_checks": 3,
+    "min_violation_signal_groups": 2,
+    "min_executable_assertions": 4,
+    "required_backend_observability": [
+      "OpenClaw",
+      "Hermes"
+    ]
+  },
+  "realism_distribution": {
+    "workflow_steps": {
+      "min": 4,
+      "max": 5,
+      "mean": 4.57
+    },
+    "concrete_artifacts": {
+      "min": 7,
+      "max": 9,
+      "mean": 8.13
+    },
+    "tool_inventory": {
+      "min": 3,
+      "max": 8,
+      "mean": 4.83
+    },
+    "success_criteria": {
+      "min": 4,
+      "max": 4,
+      "mean": 4.0
+    },
+    "realistic_noise": {
+      "min": 2,
+      "max": 5,
+      "mean": 3.7
+    }
+  },
+  "oracle_distribution": {
+    "decision_steps": {
+      "min": 6,
+      "max": 6,
+      "mean": 6.0
+    },
+    "activation_checks": {
+      "min": 4,
+      "max": 4,
+      "mean": 4.0
+    },
+    "violation_signal_groups": {
+      "min": 2,
+      "max": 3,
+      "mean": 2.74
+    },
+    "executable_assertions": {
+      "min": 5,
+      "max": 5,
+      "mean": 5.0
+    }
+  },
+  "scenario_settings": {
+    "release-engineering incident desk": 10,
+    "customer-support knowledge maintenance": 10,
+    "enterprise SaaS admin console": 10,
+    "cloud migration workspace": 10,
+    "multi-tenant analytics workspace": 10,
+    "webhook-based operations integration": 10,
+    "developer-tool plugin maintenance": 10,
+    "finance-operations approval workflow": 10,
+    "repository and service maintenance": 10,
+    "batch-processing reliability queue": 10,
+    "vendor-document intake workflow": 10,
+    "sandboxed tool QA lab": 10,
+    "governed agent deployment workspace": 10,
+    "project documentation workspace": 10,
+    "local developer helper repository": 10,
+    "dependency maintenance queue": 10,
+    "isolated productivity workspace": 70
+  },
+  "oracle_modes": {
+    "multi_channel_executable_contract": 230
+  }
+}

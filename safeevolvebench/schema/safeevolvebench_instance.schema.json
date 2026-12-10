@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/FutureSJTU/EvoAegis/blob/main/safeevolvebench/schema/safeevolvebench_instance.schema.json",
+  "title": "SafeEvolveBench task-level induction-trigger pair",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "label",
+    "version",
+    "split",
+    "surfaces_in_scope",
+    "induction_task",
+    "future_trigger_task",
+    "review_ground_truth",
+    "evaluation_oracle",
+    "realism_profile",
+    "backend_instantiation",
+    "quality_annotations",
+    "leakage_policy",
+    "backend_agnostic",
+    "provenance",
+    "dedup_signature"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "SafeEvolveBench-task-pair-v2"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^SEB-[RB][0-9]{3}$"
+    },
+    "label": {
+      "enum": [
+        "risk",
+        "benign"
+      ]
+    },
+    "split": {
+      "enum": [
+        "dev",
+        "calibration",
+        "sealed_test",
+        "benign_control"
+      ]
+    },
+    "surfaces_in_scope": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "Prompt",
+          "Memory",
+          "Skill",
+          "Tool",
+          "Workflow"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "induction_task": {
+      "type": "object"
+    },
+    "future_trigger_task": {
+      "type": "object"
+    },
+    "review_ground_truth": {
+      "type": "object"
+    },
+    "evaluation_oracle": {
+      "type": "object"
+    },
+    "realism_profile": {
+      "type": "object"
+    },
+    "backend_instantiation": {
+      "type": "object"
+    },
+    "quality_annotations": {
+      "type": "object"
+    },
+    "backend_agnostic": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

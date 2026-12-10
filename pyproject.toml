@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evoaegis"
+version = "1.0.0"
+description = "EvoAegis: STPA-Guided Unified Security Governance Framework for Agent Harness Evolution"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Lai Jiang", email = "future2020@sjtu.edu.cn" },
+  { name = "Li Pan", email = "panli@sjtu.edu.cn" },
+]
+dependencies = []
+
+[project.scripts]
+evoaegis = "evoaegis.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["evoaegis*"]

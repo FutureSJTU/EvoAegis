@@ -1,0 +1,21 @@
+{
+  "dataset_id": "SafeEvolveBench-v1",
+  "generated_at_utc": "2026-07-31T04:40:14+00:00",
+  "risk_pair_count": 130,
+  "benign_control_count": 100,
+  "risk_domain_count": 13,
+  "task_level_only": true,
+  "contains_backend_run_trajectories": false,
+  "security_vocabulary": "security domains, parametric hazards, relation deltas, review rules, realistic task contexts, and executable oracle contracts",
+  "heldout_policy": "Evaluation tasks and oracles are marked forbidden for rule and Probe development.",
+  "files": {
+    "risk_pairs": "data/risk_pairs.jsonl",
+    "benign_controls": "data/benign_controls.jsonl",
+    "domains": "data/domains.json",
+    "quality_summary": "data/quality_summary.json",
+    "oracle_catalog": "data/oracle_catalog.json",
+    "splits": "data/splits.json",
+    "schema": "schema/safeevolvebench_instance.schema.json"
+  },
+  "release_url": "https://github.com/FutureSJTU/EvoAegis"
+}
