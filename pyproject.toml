@@ -10,8 +10,7 @@ readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
 authors = [
-  { name = "Lai Jiang", email = "future2020@sjtu.edu.cn" },
-  { name = "Li Pan", email = "panli@sjtu.edu.cn" },
+  { name = "EvoAegis Contributors" },
 ]
 dependencies = []
 

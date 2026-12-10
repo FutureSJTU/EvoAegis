@@ -2,13 +2,6 @@
 
 Official repository for the AAAI-27 paper **"EvoAegis: STPA-Guided Unified Security Governance Framework for Agent Harness Evolution"**.
 
-**Authors:** Lai Jiang<sup>1,2</sup>, Xiaoyan Wang<sup>3</sup>, Huifang Cheng<sup>4</sup>, Xiaohan Zhang<sup>1,2</sup>, and Li Pan<sup>1,2,5*</sup>  
-<sup>1</sup>School of Computer Science, Shanghai Jiao Tong University  
-<sup>2</sup>Shanghai Key Laboratory of Integrated Administration Technologies for Information Security  
-<sup>3</sup>Information Technology Service Center of People's Court  
-<sup>4</sup>China Justice Big Data Institute  
-<sup>5</sup>Zhangjiang Institute for Advanced Study  
-
 ![EvoAegis Overview](assets/evoaegis_governance_workflow.png)
 
 ## Overview
